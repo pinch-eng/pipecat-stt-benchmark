@@ -272,6 +272,15 @@ def create_openai_realtime() -> FrameProcessor:
     )
 
 
+def create_pinch() -> FrameProcessor:
+    from stt_benchmark.pinch_stt import PinchSTTService
+
+    return PinchSTTService(
+        api_key=_get_env("PINCH_API_KEY"),
+        language=Language.EN_US,
+    )
+
+
 def create_sambanova() -> FrameProcessor:
     from pipecat.services.sambanova.stt import SambaNovaSTTService
 
@@ -399,6 +408,10 @@ STT_SERVICES: dict[str, ServiceDefinition] = {
     "openai_realtime": ServiceDefinition(
         factory=create_openai_realtime,
         required_env_vars=["OPENAI_API_KEY"],
+    ),
+    "pinch": ServiceDefinition(
+        factory=create_pinch,
+        required_env_vars=["PINCH_API_KEY"],
     ),
     "sambanova": ServiceDefinition(
         factory=create_sambanova,

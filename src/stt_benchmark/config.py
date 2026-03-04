@@ -41,6 +41,7 @@ class BenchmarkConfig(BaseSettings):
     hathora_api_key: str = Field(default="", alias="HATHORA_API_KEY")
     nvidia_api_key: str = Field(default="", alias="NVIDIA_API_KEY")
     openai_api_key: str = Field(default="", alias="OPENAI_API_KEY")
+    pinch_api_key: str = Field(default="", alias="PINCH_API_KEY")
     sambanova_api_key: str = Field(default="", alias="SAMBANOVA_API_KEY")
     sarvam_api_key: str = Field(default="", alias="SARVAM_API_KEY")
     soniox_api_key: str = Field(default="", alias="SONIOX_API_KEY")

@@ -31,6 +31,7 @@ class ServiceName(str, Enum):
     NVIDIA = "nvidia"
     OPENAI = "openai"
     OPENAI_REALTIME = "openai_realtime"
+    PINCH = "pinch"
     SAMBANOVA = "sambanova"
     SARVAM = "sarvam"
     SPEECHMATICS = "speechmatics"
